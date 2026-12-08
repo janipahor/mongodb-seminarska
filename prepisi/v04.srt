@@ -1,440 +1,496 @@
-﻿1
-00:00:05,230 --> 00:00:08,430
-Gore so v korenjine ne v slovenski narodni identiteti.
+1
+00:00:00,568 --> 00:00:08,069
+Gore so v korenjine neuslovenski narodni identiteti.
 
 2
-00:00:09,070 --> 00:00:22,740
-Nemara že nekoliko obrabljena trditev.
+00:00:20,069 --> 00:00:23,069
+Nemara že nekoliko obrabljena trditev,
 
 3
-00:00:23,540 --> 00:00:25,880
-Pa vendar bi se morda prav zato morali vprašati,
+00:00:23,070 --> 00:00:26,069
+pa vendar bi se morda prav zato morali vprašati.
 
 4
-00:00:32,880 --> 00:00:34,680
-kaj natanko nam pomeni gorski svet,
+00:00:30,069 --> 00:00:35,069
+Kaj natanko nam pomeni gorski svet?
 
 5
-00:00:35,600 --> 00:00:37,840
-kako je oblikoval našo kolektivno identiteto
+00:00:35,070 --> 00:00:40,081
+Kako je oblikoval našo kolektivno identiteto in kakšne izzive nam postavlja danes?
 
 6
-00:00:37,840 --> 00:00:39,820
-in kakšne izzive nam postavlja danes.
-
-7
-00:00:46,440 --> 00:00:48,940
+00:00:46,069 --> 00:00:49,069
 Smo dobri gospodari svojega koščka Alpskega raja.
 
+7
+00:01:42,070 --> 00:01:45,069
+Ukrajanski gori so se krajani zbrali,
+
 8
-00:00:49,420 --> 00:01:45,030
-V Branski gori so se krajani zbrali,
+00:01:45,070 --> 00:01:47,824
+da bi skupaj z odločevalci in strokovnjaki razpravljali
 
 9
-00:01:45,290 --> 00:01:47,190
-da bi skupaj z odločevalci in strokovnjaki
+00:01:47,825 --> 00:01:51,069
+o smiselnosti gradnje nove žičnice na vrh Vitrenca.
 
 10
-00:01:47,190 --> 00:01:50,690
-razpravljali o smiselnosti gradnje nove žičnice na vrh vitrenca.
+00:01:51,070 --> 00:01:55,069
+Ta bi, po mnenju nekaterih, pomembno prispevala k razvoju turizma
 
 11
-00:01:50,690 --> 00:01:58,950
-Ta bi, po mnenju nekaterih, pomembno prispevala k razvoju turizma in obenem nodila potrebna delona mesta lokalnemu prebivalstvu.
+00:01:55,070 --> 00:02:00,000
+in obenem nodila potrebna delovna mesta lokalnemu prebivalstvu.
 
 12
-00:02:03,410 --> 00:02:10,970
-Toda po mnenju drugih bižičnica grobo posegla v življenjski prostor avtohtonega in simbolnega divjega petelina, ki naseljuje prav pobočje vitranca.
+00:02:03,069 --> 00:02:06,728
+Toda po mnenju drugih pižičnica grobo posegla v življenjski prostor
 
 13
-00:02:19,240 --> 00:02:23,500
-To je le ena izmed skotb, ki pričajo tem, kakšne izjive predstavlja življenje v gorah.
+00:02:06,752 --> 00:02:11,081
+avtohtonega in simbolnega divjega petelina, ki naseljuje prav pobočje vitrenca.
 
 14
-00:02:23,500 --> 00:02:47,180
-Z obdajočimi lepotami karavanki in julijskih alp, Krajanska gora že več kot stoletje vzgornjo Savsko dolino in vse posod privablja ljubitelje gora.
+00:02:18,889 --> 00:02:23,581
+To je le ena izmed skotb, ki pričajo tem, kakšne izjive predstavlja življenje v gorah.
 
 15
-00:02:47,380 --> 00:03:20,600
-Obiskovalce pritegnejo bela pobočja alpskih vrhov.
+00:02:39,229 --> 00:02:43,105
+Z obdajočimi lepotami karavanki in njulijskih alp, Krenska gora že več
 
 16
-00:03:20,600 --> 00:03:23,600
-Slovenske Alpe so namreč v širšem geografskem okviru
+00:02:43,129 --> 00:02:47,241
+kot stoletje vzgorne savsko dolino in vse posod privablja ljubitelje gora.
 
 17
-00:03:23,600 --> 00:03:26,600
-umeščene v pas južnih apneniških Alp.
+00:03:03,369 --> 00:03:11,369
+Obiskovalce pritegnejo bela pobočja alpskih vrhov.
 
 18
-00:03:26,600 --> 00:03:36,410
-Te so po večini zgrajene iz apnenca in dolomita,
+00:03:20,589 --> 00:03:23,610
+Slovenske alpe so namreč v širšem geografskem
 
 19
-00:03:36,410 --> 00:03:44,760
-ki jim daje ta značilno belo barvo.
+00:03:23,634 --> 00:03:26,601
+okviru umeščene v pas južnih apneniških alp.
 
 20
-00:03:44,760 --> 00:03:47,760
-Prav to jih v Benem loču je od sicer mogočnejših,
+00:03:30,949 --> 00:03:38,961
+Te so po večini zgrajene iz apnenca in dolomita, ki jim daje ta značilno belo barvo.
 
 21
-00:03:47,760 --> 00:03:50,760
-toda temnih granitnih masivov centralnih Alp.
+00:03:44,489 --> 00:03:47,677
+Prav to jih v Benem ločuje od sicer mogočnejših,
 
 22
-00:03:50,760 --> 00:04:06,550
-Zapustimo slikovito dolino Velike Pišnice
+00:03:47,701 --> 00:03:50,701
+toda temnih granitnih masivov centralnih alp.
 
 23
-00:04:06,550 --> 00:04:09,550
-in se postram po teh pričnemo uspenjati proti vršiču,
+00:04:02,069 --> 00:04:05,933
+Ko zapustimo slikovito dolino Velike Pišnice in
 
 24
-00:04:09,550 --> 00:04:14,550
-ne moremo mimo globokih človeških zgod, ki se skrivajo pod tančico naravnih lepot.
+00:04:05,957 --> 00:04:10,081
+se po stran poteh pričnemo uspenjati proti Vršiču,
 
 25
-00:04:39,800 --> 00:04:43,800
-Že leto in pol pod vrhovi Julijskih Alp obnijo topovi in odmjevajo mitraljezi.
+00:04:10,669 --> 00:04:15,049
+ne moremo ni v globokih človeških zgod, ki se skrivajo pod tančico naravnih lepot.
 
 26
-00:04:49,760 --> 00:04:52,760
-Velika vojna je neusmiljeno odarila po alpskem raju.
+00:04:36,070 --> 00:04:43,069
+Že leto in pol pod vrhovi Julijskih Alp obnijo topovi in odmevajo mitraljezi.
 
 27
-00:04:58,240 --> 00:05:04,240
-Da bi omogočila oskrbo Soške fronte, je Austro-Ugrsko oblast odredila izgradnjo nove ceste preko vršiškega prelaza,
+00:04:44,069 --> 00:04:50,069
+Velika vojna je neusmiljeno odarila po Alpskem raju.
 
 28
-00:05:05,240 --> 00:05:07,240
-za delo pa so morali poprijeti ruski vojni v letniki.
+00:04:56,069 --> 00:05:00,199
+Da bi omogočila oskrbo Soške fronte, je avstro-ogrska oblast
 
 29
-00:05:13,270 --> 00:05:16,270
-Leta 1916 so spoznali tragično moč narave.
+00:05:00,223 --> 00:05:04,081
+odredila izgradnjo nove ceste preko vršičkega prelaza,
 
 30
-00:05:16,270 --> 00:05:54,630
-moč narave. Le nekaj mesecev zatem so tovarši premenulnih ruskih delavcev prostobolno zgradili kapelico,
+00:05:05,069 --> 00:05:08,069
+za delo pa so morali poprijeti ruski vojni ujetniki.
 
 31
-00:05:55,030 --> 00:05:59,910
-ki še danes, v spomin in opomin, so jih ob osmi serpentini vršiške ceste.
+00:05:13,069 --> 00:05:17,069
+Leta 1916 so spoznali tragično moč narave.
 
 32
-00:07:02,220 --> 00:07:08,720
-Ko človek postoji pod stemami gorskih vrhov, se mu lahko odstrea pogled v skrivnostni svet ljudskega pripovednega izročila.
+00:05:56,069 --> 00:06:00,000
+V spomin in napomin so je ob osmi serpentini vršiške ceste.
 
 33
-00:07:17,120 --> 00:07:23,740
-Ajdovska deklica je bila sojnica, ki je obiskovala mlade matere in prerokovala njihovim novorajenčkom, kako bodo živeli.
+00:07:02,268 --> 00:07:05,651
+Ko človek postoji pod stemami gorskih vrhov, se mu lahko odstre
 
 34
-00:07:23,740 --> 00:07:34,750
-Tako je neke noči prišla tudi k mladi planšarici v Trento.
+00:07:05,675 --> 00:07:08,801
+pogled v skrivnostni svet ljudskega pripovednega izročila.
 
 35
-00:07:34,750 --> 00:07:44,030
-Mati, ki je pravkoli povila sinčka, je v topli koči spala.
+00:07:17,069 --> 00:07:20,238
+Ajdovska Deklica je bila sojnica, ki je obiskovala mlade
 
 36
-00:07:44,030 --> 00:07:51,190
-Ajdovska deklica pa se je neslišno približala z ibevki,
+00:07:20,262 --> 00:07:23,841
+matere in prerokovala njihovim novorajenčkom, kako bodo živeli.
 
 37
-00:07:51,190 --> 00:07:57,900
-se sklonila kot rokvo in jo prerokovala.
+00:07:31,069 --> 00:07:35,069
+Tako je neke noči prišla tudi k mladi planšarici v Trento.
 
 38
-00:07:57,900 --> 00:08:00,900
-Ko boš zrasel mladeniča, boš postal pogumen lovec,
+00:07:40,069 --> 00:07:44,069
+Mati, ki je pravkoli povila sinčka, je v topli koči spala.
 
 39
-00:08:00,900 --> 00:08:03,900
-kakršnega še ni bilo pod prisankom.
+00:07:48,069 --> 00:07:50,962
+Ajdovska Deklica pa se je neslišnjo približala
 
 40
-00:08:03,900 --> 00:08:07,900
-V previsnih skala boš zalezoval belega kozla zlatimi rogovi.
+00:07:50,986 --> 00:07:54,081
+zibel, ki je se sklonila kot roko in prerokovala.
 
 41
-00:08:07,900 --> 00:08:11,820
-Boš ustreljil.
+00:07:58,069 --> 00:08:00,000
+Ko bo zraso mladeniča.
 
 42
-00:08:11,820 --> 00:08:20,870
-Ko pa so za to prerog bo izvedele sestre Ajdovske deklice,
+00:08:00,069 --> 00:08:03,189
+spostal pogumen lovec, kakršnega še ni bilo pod prisankom.
 
 43
-00:08:20,870 --> 00:08:24,690
-So jo preklele, da jo okamenela, ko se je vrnila v prisanško steno.
+00:08:04,429 --> 00:08:07,749
+V previsnih skala boš zalezoval belega kozla zlatimi rogovi.
 
 44
-00:08:27,790 --> 00:08:33,370
-Tam, kaj je še dan današnji in žalostno strmi z velikimi, kamnitimi očmi, udaljavo.
+00:08:10,469 --> 00:08:11,829
+Kozla boš ustrelil.
 
 45
-00:08:36,380 --> 00:08:41,320
-Dobrosrčna velikanka je sicer okamenela, a njena prerogba se je uresničila.
+00:08:17,069 --> 00:08:20,729
+Ko pa so zato prerogbo izvedele sestre ajdovske deklice,
 
 46
-00:08:42,700 --> 00:08:48,640
-Lepi trenterski deček je zraso v pogumnega lovca in bele žene triklavskih gora so ga sprejela v svoje varstvo.
+00:08:21,414 --> 00:08:24,749
+so jo preklele, da je okamenela, ko se je vrnila v prisansko steno.
 
 47
-00:08:53,950 --> 00:09:04,250
-Dovolile smo v stopu zlatrogovo kraljestvo, miril puško zlatroga.
+00:08:27,759 --> 00:08:33,449
+Tam, kaj je še dan današnji in žalostno strmi z velikimi, kamnitimi očmi, udaljavo.
 
 48
-00:09:04,250 --> 00:09:12,480
-Lovec se je sprva držal za povedi,
+00:08:36,329 --> 00:08:41,389
+Dobrosrčna velikanka je sicer okamenela, a njena prerogba se je uresničila.
 
 49
-00:09:12,480 --> 00:09:20,870
-tudi nekod si je njegova ljubljena deklica zaželela in je nik nega darila.
+00:08:42,789 --> 00:08:45,818
+Lepi trenterski deček je zraso v pogumnega lovca in bele
 
 50
-00:09:20,870 --> 00:09:25,230
-V goreči želi, da bi ustregal,
+00:08:45,842 --> 00:08:48,721
+žena triklavskih gora so ga sprejela v svoje varstvo.
 
 51
-00:09:25,230 --> 00:09:30,030
-se je trendrski Lovec odpravil v gore in ustoril prav tisto,
+00:08:53,749 --> 00:08:56,269
+Dovolile smo v stopu zlatrogovo kraljestvo.
 
 52
-00:09:30,030 --> 00:09:33,030
-pred čemer so ga svarile bele žene.
+00:08:57,149 --> 00:09:04,308
+Dalen ni namiril puško zlatroga.
 
 53
-00:09:33,030 --> 00:09:56,430
-Še danes po triglavskih strminah raste drobni iskrivnostni cvet – triglavska roža.
+00:09:10,669 --> 00:09:12,529
+Lavec se je sprva držal za povedi.
 
 54
-00:09:56,430 --> 00:10:00,430
-Zlatorogove police še danes prečkajo triglavsko steno.
+00:09:16,989 --> 00:09:20,809
+Toda nekod si je njegova ljubljena deklica zaželela in menitnega darila.
 
 55
-00:10:00,430 --> 00:10:03,430
-Tudi pravi zlatrogo zaklatno ni ustal.
+00:09:24,969 --> 00:09:28,988
+V goreči želi, da bi ustregal, se je trenterski lovec odpravil v
 
 56
-00:10:03,430 --> 00:10:08,640
-Kraljevska lepota Trigljovskih gora.
+00:09:29,012 --> 00:09:32,981
+gore in ustoril prav tisto, pred čemer so ga svarile bele žene.
 
 57
-00:10:08,640 --> 00:10:32,540
-Vsako leto, na drugo soboto v augustu,
+00:09:40,048 --> 00:09:48,049
+Zlatrogove police še danes prečkajo triklavsko stranje.
 
 58
-00:10:32,540 --> 00:10:36,540
-s prežiganjem ogna vzdolj celotnih Alp,
+00:09:50,848 --> 00:09:54,789
+Še danes po triglavskih strminah raste drobni skrivnostni cvet.
 
 59
-00:10:36,540 --> 00:10:38,540
-recimo temu od Dunaja do Nice,
+00:09:55,449 --> 00:09:56,449
+Triglavska roža.
 
 60
-00:10:38,540 --> 00:10:42,540
-opozorimo na skupne pereče, probleme varovanja
+00:09:57,469 --> 00:10:00,000
+Zlatrogove police še danes prečkajo triglavsko stranje.
 
 61
-00:10:42,540 --> 00:10:45,540
-transnega razvoja v Alpskem loku.
+00:10:00,069 --> 00:10:03,729
+Tudi pravi za trogo zakladno mi je ustal.
 
 62
-00:10:45,540 --> 00:10:49,540
-Sama akcija izvira z konca 80-ih let v Švici,
+00:10:06,309 --> 00:10:08,549
+Kraljevska lepota Triglovskih gora.
 
 63
-00:10:49,540 --> 00:10:52,540
-se je potem zelo hitro proširila vzdolj alpskega loka,
+00:10:30,749 --> 00:10:34,887
+Vsako leto na drugo soboto v augustu z prežiganjem ogna
 
 64
-00:10:52,540 --> 00:10:59,540
-Zdaj v Šalpskega loka v Sloveniji je praktično že tudi več kot 20 let prisotna.
+00:10:34,911 --> 00:10:38,761
+vzdolj celotnih Alp, recimo temu od Dunaja do Nice,
 
 65
-00:11:07,670 --> 00:11:12,670
-Ogn v Alpah je tradicionalna prireditev, ki jo cipra Slovenija organizira že vrsto let.
+00:10:39,469 --> 00:10:45,481
+opozorimo na skupne pereče, probleme varovanja, transnega razvoja v Alpskem loku.
 
 66
-00:11:12,670 --> 00:11:18,670
-Leto smo se odpravili na Vršič, zato da bi se pogovorili o dediščini tega gorskega prelaza,
+00:10:46,029 --> 00:10:49,857
+Sama akcija izvira s konca 80-ih let v Švici, se
 
 67
-00:11:18,670 --> 00:11:22,670
-prometnih obremenitvah in sploh spoznavali gore, ki se lahko navdih.
+00:10:49,881 --> 00:10:53,961
+je potem zelo hitro razširila vzdolj Alpskega loka.
 
 68
-00:11:22,670 --> 00:11:31,430
-Za letošnjo lokacijo smo se izbrali Vršič, ker se na tem območju krasno prepleta več različnih tematik.
+00:10:55,149 --> 00:10:59,789
+v Sloveniji je praktično že tudi več kot 20 let prisotna.
 
 69
-00:11:31,430 --> 00:11:36,870
-Od izrednega nabora naravne in kulturne dediščine Moče Nature 2000,
+00:11:07,469 --> 00:11:12,449
+Ogn v Alpah je tradicionalna prireditev, ki jo Cipra Slovenija organizira že vrsto let.
 
 70
-00:11:36,870 --> 00:11:39,670
-obvarovano Moče Triglavskega narodnega parka.
+00:11:12,918 --> 00:11:15,672
+Leto smo se odpravili na Vršič, zato da bi se
 
 71
-00:11:39,670 --> 00:11:55,250
-Na Vitrancu je načrtovana Krožnokabinska žičnica.
+00:11:15,696 --> 00:11:18,461
+pogovorili o dediščini tega gorskega prelaza,
 
 72
-00:11:55,250 --> 00:11:59,890
-V hkrati pa je Vitranc tudi življenjski prostor Devega peteljina.
+00:11:18,569 --> 00:11:22,489
+prometnih obremenitvah in sploh spoznavali gore, ki se lahko navdih.
 
 73
-00:11:59,890 --> 00:12:02,450
-Cipra Slovenija je organizirala okroglo mizo,
+00:11:24,913 --> 00:11:28,160
+Za letošnje lokacijo smo se izbrali vršič, ker se na
 
 74
-00:12:02,450 --> 00:12:05,890
-zato da so se med seboj srečali deležniki iz različnih področij.
+00:11:28,184 --> 00:11:31,381
+tem območju krasno prepletal več različnih tematik.
 
 75
-00:12:05,890 --> 00:12:10,390
-V okrogli mizi so bistvu nismo spraševali ali eno ali drugo,
+00:11:31,489 --> 00:11:34,749
+Od izrednega nabora naravne in kulturne dediščine,
 
 76
-00:12:10,390 --> 00:12:14,730
-pač pa smo na nek način vsem deležnikom povabljeni, mislim, tudi javnosti,
+00:11:35,309 --> 00:11:39,569
+območe Nature 2000, obvarovano območe Triglavskega narodnega parka.
 
 77
-00:12:15,050 --> 00:12:19,710
-dali nalogo, kako v resnici zakotoviti pogoje obojega.
+00:11:51,089 --> 00:11:55,329
+Na Vitrancu je načrtovana kružnokabinska žičnica,
 
 78
-00:12:25,530 --> 00:12:29,690
-Ogon v Alpa smo organizirali v sodelovanju z mladimi iz Cipre.
+00:11:55,354 --> 00:12:00,000
+v hkrati pa je Vitranc tudi življenjski prostor delega peteljina.
 
 79
-00:12:30,050 --> 00:12:36,690
-Pripravili smo delavnice, ustvarjalne delavnice, preko katerih smo iskali, kaj nam gore govorijo.
+00:12:00,119 --> 00:12:02,863
+Cipra Slovenija je organizirala okroglo mizo zato, da
 
 80
-00:12:36,690 --> 00:12:44,630
-Njihov namen je bil razumeti oziroma prepoznati pomen gora in kako nas gore nagovarjajo pri ustvarjanju.
+00:12:02,887 --> 00:12:05,801
+so se med seboj srečali deležniki iz različnih področji.
 
 81
-00:12:44,630 --> 00:12:51,030
-In zato smo imeli tako legovne delavnice, kot delavnice poezije in pa delavnice z naravnih materialov.
+00:12:06,789 --> 00:12:10,807
+V okrogli mizi so bistvo nismo spraševali ali eno ali drugo, pač pa
 
 82
-00:12:52,730 --> 00:12:56,670
-Pri Cipri Slovenija se zauzemamo za trajnostni razvoj gorskih območij,
+00:12:10,831 --> 00:12:14,801
+smo na nek način vsem deležnikom povabljeni, mislim tudi javnosti,
 
 83
-00:12:57,090 --> 00:13:01,430
-če se pa ni brez ustreznega rokovanja z naravno in kulturno dediščino.
+00:12:14,989 --> 00:12:19,809
+dali nalogo, kako v resnici zakotoviti pogoje obojega.
 
 84
-00:13:01,930 --> 00:13:06,790
-In zdaj, na kakšen način lahko naravno in kulturno dediščino ohranjamo?
+00:12:28,769 --> 00:12:32,605
+Ogeno Alpa smo organizirali v sodelovanju z mladimi iz Cipra. Pripravili smo
 
 85
-00:13:07,210 --> 00:13:12,550
-Na tak, da prvi vrsti sploh vemo, zakaj pri naravno in kulturno dediščini gre.
+00:12:32,629 --> 00:12:36,781
+delavnice, ustvarjalne delavnice, preko katerih smo iskali, kaj nam gore govorijo.
 
 86
-00:13:12,550 --> 00:13:17,030
-da jo poznamo, prepoznamo, da se je zavedamo.
+00:12:43,109 --> 00:12:47,136
+Njihov namen je bil razumeti oziroma prepoznati pomen gora in kako nas gore nagovarjajo pri ustvarjanju
 
 87
-00:13:17,770 --> 00:13:22,890
-Če imamo do njej nek oseben odnos, bomo tudi vedeli, zakaj je neko stvar vredno ohranjati.
+00:12:47,160 --> 00:12:51,160
+in zato smo imeli tako likovne delavnice kot delavnice poezije in pa delavnice z naravnih materialov.
 
 88
-00:13:25,440 --> 00:13:29,180
-Pripravili smo potem tudi razstavo, ki je bila razstavljena v Rajačo Likoči
+00:12:53,909 --> 00:12:57,897
+Pri Cipri Slovenija se zauzememo za trajnostni razvoj gorskih območij,
 
 89
-00:13:29,180 --> 00:13:35,720
-in s tem upozorili, da gore niso samo prostor gibanja in športa, ampak tudi prostor na odiha.
+00:12:57,921 --> 00:13:01,921
+če se pa ni brez ustreznega rokovanja z naravno in kulturno dediščino.
 
 90
-00:13:36,100 --> 00:14:13,740
-Če se pogovarjamo o sodobnih problemih ali pa lahko rečemo kar izzivih alpskega sveta,
+00:13:02,033 --> 00:13:06,409
+In zdaj, na kakšen način lahko naravno in kulturno dediščino ohranjamo?
 
 91
-00:14:13,740 --> 00:14:22,740
-Mislim, da ni težko izpostaviti problema podnebnih sprememb in spreminjajočih se naravnih pogojev, ki so jim Alpe izpostavljene.
+00:13:14,583 --> 00:13:18,534
+Na tak, da prvi vrsti sploh vemo, zakaj pri naravnim kulturni dediščini gre. Da jo poznamo, prepoznamo, da
 
 92
-00:14:22,740 --> 00:14:28,740
-V krati pa je vse večji pritisk zaradi turizma, pa tudi sicer v samo visokogorje.
+00:13:18,558 --> 00:13:22,758
+se je zavedamo. Če imamo do njej nek oseben odnos, bomo tudi vedeli, zakaj je neko stvar vredno ohranjati.
 
 93
-00:14:28,740 --> 00:14:35,740
-Ključna naloga v 21. letu je zopet kot vedno prej, kako najde to ravnotežje med interes v tem prostoru
+00:13:27,789 --> 00:13:31,800
+Pripravili smo potem tudi razstavo, ki je bila razstavljena v rejačo likoči in s tem
 
 94
-00:14:35,740 --> 00:14:42,740
-in seveda tudi ohranjenjem ekosistemskega potencijala. Gora, ki z naravnimi verji seveda zalagajo širše območje.
+00:13:31,824 --> 00:13:35,801
+upozorili, da gore niso samo prostor gibanja in športa, ampak tudi prostor no diha.
 
 95
-00:14:42,740 --> 00:15:08,180
-Spravno je lahko vresniti alepski prostor, ki ima pa manjše samočestilne sposobnosti in bistveno hitreje pokaže neke omejitvene, da javniki kot morda v prostoranih ravninah zelo dobro lakimo se v papir našega početja v prostoru in zelo hitro pokaže, če gremo ljudi s svojimi prostorskimi a prezvojnimi apetiti preko te meje, da se nam seveda to obrne v našo škodo,
+00:13:52,069 --> 00:13:56,047
+Pripravili smo tudi razstavo.
 
 96
-00:15:08,180 --> 00:15:13,760
-kar pomeni, da prizadanemo tako biodiverziteto kot regeneracijske sposobnosti naravnih virov.
+00:14:05,858 --> 00:14:09,866
+Če se pogovarjamo o sodobnih problemih ali pa
 
 97
-00:15:20,230 --> 00:15:25,070
-Prelazi so v bistvu, zaredi tega, ker so v stičišče tako zanimljivih pojavov,
+00:14:09,890 --> 00:14:13,821
+lahko jim rečemo kar izzivih alpskega sveta,
 
 98
-00:15:25,510 --> 00:15:27,550
-velikrat zelo preobremenjeni.
+00:14:14,809 --> 00:14:18,844
+mislim, da ni težko izpostaviti problema podnebnih sprememb in seveda
 
 99
-00:15:27,950 --> 00:15:31,490
-Ravnoletvšnjen ogon Alpah je bil posvečen tim gorskim prelazem,
+00:14:18,868 --> 00:14:22,681
+spreminjajočih se naravnih pogojev, ki so jim alpe izpostavljene.
 
 100
-00:15:31,610 --> 00:15:35,730
-zato da pokažemo, na kakšen način jih lahko tudi obiščemo, na bolj trajnostav način.
+00:14:22,682 --> 00:14:28,209
+Hkrati pa vse večji pritisk zaradi turizma pa tudi sicer v samo visokogorje.
 
 101
-00:15:36,850 --> 00:15:47,630
-Ljudske pripovedi nem že stoletja sporočajo storodavne mudrosti.
+00:14:31,009 --> 00:14:35,048
+Ključna naloga v 21. letu je zopet kot vedno prej, kako najde to ravnotežje med
 
 102
-00:15:48,130 --> 00:15:56,120
-Morda te resnice niso posod vidne na prvi pogled.
+00:14:35,072 --> 00:14:39,021
+interes v tem prostoru in seveda tudi ohranjenjem ekosistemskega potencijala.
 
 103
-00:15:57,160 --> 00:15:59,320
-Morda se razkrivajo v pisih pokrajne,
+00:14:39,449 --> 00:14:42,229
+Gora, ki s naravnimi verji seveda zalagajo širše območje.
 
 104
-00:16:02,320 --> 00:16:04,980
-morda v pozabljenih družbenih običajah in vrednotah,
+00:14:45,649 --> 00:14:49,565
+Spravno je lahko v resnic alpski prostor, ki ima pa manjše samočestilne sposobnosti
 
 105
-00:16:09,540 --> 00:16:12,940
-to da vsele je v spredju večblasno razmerjeno človekom in okoljem,
+00:14:49,589 --> 00:14:53,661
+in bistveno hitreje pokaže neke omejitvene dejavnike kot morda v prostoranih ravninah.
 
 106
-00:16:18,030 --> 00:16:19,910
-med rentrskim lovcem in zlatorogom.
+00:14:57,069 --> 00:15:00,978
+Zelo dobro lahko se v papir našega početja v prostoru in zelo hitro pokaže,
 
 107
-00:16:23,850 --> 00:16:27,670
-Bomo v luči sodobnih izzivov uspeli ohraniti to neprecenivo ravnovesje,
+00:15:01,002 --> 00:15:05,081
+če gremo ljudje s svojimi prostorskimi ali prezvoljnimi apetiti preko te meje,
 
 108
-00:16:27,750 --> 00:16:30,690
-ki nam je bilo podedovano skozi generacije naših predhodnikov.
+00:15:05,809 --> 00:15:09,797
+da se nam seveda to obrne v našo škodo, kar pomeni, da prizadanemo
 
 109
-00:17:03,940 --> 00:17:09,520
-Prihodnost gorskega sveta okoli nas mora temeliti na razumnih odločitvah in sodelovanju,
+00:15:09,821 --> 00:15:13,821
+tako biodiverziteto kot regeneracijske sposobnosti naravnih virov.
 
 110
-00:17:09,520 --> 00:17:15,640
+00:15:20,109 --> 00:15:23,966
+Prelazi so v bistvu, zradi tega, ker so stičišče tako
+
+111
+00:15:23,990 --> 00:15:27,641
+zanimljivih pojavov, velikrat zelo preobremenjeni.
+
+112
+00:15:27,869 --> 00:15:31,747
+Ravno letošnjen ogel mal pa je bil posvečen tim gorskim prelazem, zato da
+
+113
+00:15:31,771 --> 00:15:35,820
+pokažemo, na kakšen način jih lahko tudi obiščemo, na bolj trajnostav način.
+
+114
+00:15:43,929 --> 00:15:47,709
+Ljudske pripovedi nem že stoletja sporočajo storodavne modrosti.
+
+115
+00:15:53,369 --> 00:15:56,189
+Morda te resnice niso posod vidne na prvi pogled.
+
+116
+00:15:57,209 --> 00:15:59,389
+Morda se razkrivajo v pisi pokrajne.
+
+117
+00:16:00,069 --> 00:16:05,069
+Morda v pozabljenih družbenih običajah in vrednotah.
+
+118
+00:16:08,909 --> 00:16:13,029
+Toda vsele je v spredju večblasno razmerjeno človekom in okoljem.
+
+119
+00:16:17,389 --> 00:16:19,989
+Med rentarskim lovcem in zlatorogom.
+
+120
+00:16:23,889 --> 00:16:27,729
+V malu luči sodobnih izzivov uspeli ohraniti to neprecenivo ravnovesje,
+
+121
+00:16:27,730 --> 00:16:30,689
+ki nam je bilo podadovano skozi generacije naših predhodnika.
+
+122
+00:17:01,609 --> 00:17:05,275
+Prihodnost gorskega sveta okoli nas mora
+
+123
+00:17:05,299 --> 00:17:09,621
+temeljiti na razumnih odločitvah in sodelovanju
+
+124
+00:17:10,208 --> 00:17:15,709
 ter skupnem poznavanju, razumevanju in spoštovanju okolja, v katerem živimo.
 

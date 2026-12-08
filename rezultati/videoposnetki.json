@@ -1,6 +1,6 @@
 [{
 	"_id": {
-		"$oid": "6b140c9536b608ad7c8de666"
+		"$oid": "6b187149356da2619e8de666"
 	},
 	"video_id": "v01",
 	"naslov": "Kmečki glas predstavlja: Ivan Esenko o vlogi vrtne mlake",
@@ -19,12 +19,12 @@
 		"komar",
 		"vrt",
 		"vrten",
+		"ukras",
 		"voden",
-		"bati",
+		"bat",
 		"daleč",
 		"dvoživka",
-		"esenko",
-		"gojišče"
+		"esenko"
 	],
 	"teme": [
 		"biotska raznovrstnost",
@@ -34,7 +34,7 @@
 },
 {
 	"_id": {
-		"$oid": "6b140c9536b608ad7c8de667"
+		"$oid": "6b187149356da2619e8de667"
 	},
 	"video_id": "v02",
 	"naslov": "Kmečki glas predstavlja: sprejem gozdnih sadik v revirju Vodice",
@@ -52,11 +52,11 @@
 		"sadika",
 		"gozd",
 		"hektar",
+		"gozen",
+		"saden",
 		"vzgoja",
 		"drevesnica",
 		"drevesničar",
-		"gozden",
-		"gozen",
 		"izbruh",
 		"milijon"
 	],
@@ -68,7 +68,7 @@
 },
 {
 	"_id": {
-		"$oid": "6b140c9536b608ad7c8de668"
+		"$oid": "6b187149356da2619e8de668"
 	},
 	"video_id": "v03",
 	"naslov": "Od ponovne uporabe do Zero Waste (Zgodbe iz Slovenije)",
@@ -84,14 +84,14 @@
 	"trajanje_s": 998,
 	"kljucne_besede": [
 		"odpadek",
+		"zero",
+		"waste",
+		"delati",
 		"podjetje",
 		"skupnost",
-		"delati",
 		"depo",
 		"praviti",
-		"waste",
-		"začeti",
-		"zero",
+		"evropski",
 		"iti"
 	],
 	"teme": [
@@ -102,7 +102,7 @@
 },
 {
 	"_id": {
-		"$oid": "6b140c9536b608ad7c8de669"
+		"$oid": "6b187149356da2619e8de669"
 	},
 	"video_id": "v04",
 	"naslov": "Ogenj v Alpah 2019: prelaz Vršič pripoveduje",
@@ -118,12 +118,12 @@
 	"trajanje_s": 1111,
 	"kljucne_besede": [
 		"gora",
-		"alpe",
 		"alpski",
 		"gorski",
 		"bel",
 		"dediščina",
 		"delavnica",
+		"alpe",
 		"deklica",
 		"kulturen",
 		"prelaz"

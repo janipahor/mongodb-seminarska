@@ -29,7 +29,7 @@ Skript uporabi bazo `video_arhiv_seminarska`, prebere vhodne JSON-e iz paketne m
 
 ## Priprava podatkov od začetka
 
-Izvirni videi so navedeni v `viri/videi.json`. Slovenski govor je bil strojno prepisan s Faster-Whisper (`large-v3-turbo`, jezik `sl`), neposredno iz zvočnega zapisa. SRT in CSV sta izvožena z orodjem `seconv` iz Subtitle Edit; pri krajših posnetkih je bilo popravljenih nekaj očitnih napak samodejnega prepisa. `obdelaj.py` bere prepis brez časovnih kod ter uporabi CLASSLA (tokenizacija, lematizacija in besedne vrste).
+Izvirni videi so navedeni v `viri/videi.json`. Slovenski govor je bil samodejno prepisan v Subtitle Edit (Speech to text, `large-v3-turbo`, jezik `sl`). Daljša posnetka sta bila prepisana po krajših odsekih; časovne kode smo zamaknili za začetek odseka in odstranili očitne ponavljajoče se napake prepoznave. Pri v03 smo manjkajoči govor okrog 02:16–03:44 dopolnili iz predhodnega prepisa istega zvoka s Faster-Whisper. Popravljene datoteke SRT smo pretvorili v CSV z orodjem `seconv` iz Subtitle Edit. `obdelaj.py` bere prepis brez časovnih kod ter uporabi CLASSLA (tokenizacija, lematizacija in besedne vrste).
 
 ```bash
 python3 -m venv .venv
