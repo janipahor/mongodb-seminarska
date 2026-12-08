@@ -29,7 +29,12 @@ Skript uporabi bazo `video_arhiv_seminarska`, prebere vhodne JSON-e iz paketne m
 
 ## Priprava podatkov od začetka
 
-Izvirni videi so navedeni v `viri/videi.json`. Slovenski govor je bil samodejno prepisan v Subtitle Edit (Speech to text, `large-v3-turbo`, jezik `sl`). Daljša posnetka sta bila prepisana po krajših odsekih; časovne kode smo zamaknili za začetek odseka in odstranili očitne ponavljajoče se napake prepoznave. Pri v03 smo manjkajoči govor okrog 02:16–03:44 dopolnili iz predhodnega prepisa istega zvoka s Faster-Whisper. Popravljene datoteke SRT smo pretvorili v CSV z orodjem `seconv` iz Subtitle Edit. `obdelaj.py` bere prepis brez časovnih kod ter uporabi CLASSLA (tokenizacija, lematizacija in besedne vrste).
+Izvirni videi so navedeni v `viri/videi.json`. Za samodejni prepis slovenskega govora smo v Subtitle Edit uporabili **Speech to text**, model `large-v3-turbo` in slovenščino (`sl`).
+
+1. Krajša posnetka (v01 in v02) smo prepisali v celoti. Pri prepisovanju daljših posnetkov v enem kosu je model ponavljal cele vrstice, zato smo zvočni posnetek v03 razrezali na 9, v04 pa na 10 odsekov. Odseki so bili dolgi do dve minuti.
+2. Vsak zvočni odsek smo v Subtitle Edit prepisali posebej in dobili ločeno datoteko SRT. Časovnim kodam vsakega odseka smo prišteli njegov začetni čas (0 s, 120 s, 240 s itd.), nato pa vse odseke po vrstnem redu združili v en SRT na videoposnetek.
+3. Odstranili smo očitne ponavljajoče se napake prepoznave. Pri v03 smo manjkajoči govor okoli 02:16–03:44 dopolnili iz predhodnega prepisa istega zvoka s Faster-Whisper. Končne datoteke SRT smo z orodjem `seconv` pretvorili v CSV in iz njih pripravili TXT brez časovnih kod.
+4. Skript `obdelaj.py` iz TXT s knjižnico CLASSLA določi meje stavkov, besedne vrste in leme ter pripravi vhodna JSON-a za MongoDB.
 
 ```bash
 python3 -m venv .venv
