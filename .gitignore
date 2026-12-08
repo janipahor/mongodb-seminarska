@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv*/
+.classla-models/
+__pycache__/
+*.wav
+*.webm
+.DS_Store
+*.pt
+mongodb-atlas-private.json

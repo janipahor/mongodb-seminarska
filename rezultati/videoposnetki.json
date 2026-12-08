@@ -1,0 +1,137 @@
+[{
+	"_id": {
+		"$oid": "6b140c9536b608ad7c8de666"
+	},
+	"video_id": "v01",
+	"naslov": "Kmečki glas predstavlja: Ivan Esenko o vlogi vrtne mlake",
+	"datum": {
+		"$date": "2020-08-21T00:00:00Z"
+	},
+	"vrsta": "informativni prispevek",
+	"vir": "Kmečki glas",
+	"povezava": "https://commons.wikimedia.org/wiki/File:Kme%C4%8Dki_glas_predstavlja-_IVAN_ESENKO_O_VLOGI_VRTNE_MLAKE.webm",
+	"izvirna_povezava": "https://www.youtube.com/watch?v=L7OUKBAPZQE",
+	"licenca": "CC BY 3.0",
+	"opis": "Ivan Esenko pojasni vlogo vrtne mlake kot življenjskega prostora in njen pomen za pestrost živali na vrtu.",
+	"trajanje_s": 97,
+	"kljucne_besede": [
+		"mlaka",
+		"komar",
+		"vrt",
+		"vrten",
+		"voden",
+		"bati",
+		"daleč",
+		"dvoživka",
+		"esenko",
+		"gojišče"
+	],
+	"teme": [
+		"biotska raznovrstnost",
+		"vrtna mlaka",
+		"varstvo okolja"
+	]
+},
+{
+	"_id": {
+		"$oid": "6b140c9536b608ad7c8de667"
+	},
+	"video_id": "v02",
+	"naslov": "Kmečki glas predstavlja: sprejem gozdnih sadik v revirju Vodice",
+	"datum": {
+		"$date": "2020-10-02T00:00:00Z"
+	},
+	"vrsta": "informativni prispevek",
+	"vir": "Kmečki glas",
+	"povezava": "https://commons.wikimedia.org/wiki/File:Kme%C4%8Dki_glas_predstavlja-_SPREJEM_GOZDNIH_SADIK_V_REVIRJU_VODICE.webm",
+	"izvirna_povezava": "https://www.youtube.com/watch?v=sm3IA-qyVHI",
+	"licenca": "CC BY 3.0",
+	"opis": "Terenski prispevek o prevzemu sadik za obnovo državnih gozdov na območju Vodic.",
+	"trajanje_s": 147,
+	"kljucne_besede": [
+		"sadika",
+		"gozd",
+		"hektar",
+		"vzgoja",
+		"drevesnica",
+		"drevesničar",
+		"gozden",
+		"gozen",
+		"izbruh",
+		"milijon"
+	],
+	"teme": [
+		"gozdarstvo",
+		"obnova gozda",
+		"varstvo okolja"
+	]
+},
+{
+	"_id": {
+		"$oid": "6b140c9536b608ad7c8de668"
+	},
+	"video_id": "v03",
+	"naslov": "Od ponovne uporabe do Zero Waste (Zgodbe iz Slovenije)",
+	"datum": {
+		"$date": "2016-05-23T00:00:00Z"
+	},
+	"vrsta": "dokumentarni video",
+	"vir": "Posoški razvojni center (PRC YT)",
+	"povezava": "https://commons.wikimedia.org/wiki/File:Od_ponovne_uporabe_do_Zero_Waste_(Zgodbe_iz_Slovenije).webm",
+	"izvirna_povezava": "https://www.youtube.com/watch?v=1AXQxzYSoSs",
+	"licenca": "CC BY 3.0",
+	"opis": "Dokumentarni prikaz ponovne uporabe in ravnanja z odpadki v občinah Vrhnika in Ljubljana.",
+	"trajanje_s": 998,
+	"kljucne_besede": [
+		"odpadek",
+		"podjetje",
+		"skupnost",
+		"delati",
+		"depo",
+		"praviti",
+		"waste",
+		"začeti",
+		"zero",
+		"iti"
+	],
+	"teme": [
+		"odpadki",
+		"ponovna uporaba",
+		"varstvo okolja"
+	]
+},
+{
+	"_id": {
+		"$oid": "6b140c9536b608ad7c8de669"
+	},
+	"video_id": "v04",
+	"naslov": "Ogenj v Alpah 2019: prelaz Vršič pripoveduje",
+	"datum": {
+		"$date": "2020-05-31T00:00:00Z"
+	},
+	"vrsta": "dokumentarni video",
+	"vir": "Nejc Kavka / CIPRA Slovenija",
+	"povezava": "https://commons.wikimedia.org/wiki/File:OGENJ_V_ALPAH_2019-_Prelaz_Vr%C5%A1i%C4%8D_pripoveduje_-_Dokumentarni_film.webm",
+	"izvirna_povezava": "https://www.youtube.com/watch?v=jIjEebg_-3g",
+	"licenca": "CC BY 3.0",
+	"opis": "Kratki dokumentarni film o naravni in kulturni dediščini gorskega območja Vršiča ter spremembah in izzivih te pokrajine.",
+	"trajanje_s": 1111,
+	"kljucne_besede": [
+		"gora",
+		"alpe",
+		"alpski",
+		"gorski",
+		"bel",
+		"dediščina",
+		"delavnica",
+		"deklica",
+		"kulturen",
+		"prelaz"
+	],
+	"teme": [
+		"naravna in kulturna dediščina",
+		"gore",
+		"varstvo okolja"
+	]
+}]
+

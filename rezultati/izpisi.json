@@ -1,0 +1,1320 @@
+{
+  "stevilo": {
+    "besede": 1911,
+    "stavki": 134,
+    "analize": 4,
+    "videoposnetki": 4
+  },
+  "top10": [
+    {
+      "video_id": "v01",
+      "top": [
+        {
+          "lema": "mlaka",
+          "n": 6
+        },
+        {
+          "lema": "komar",
+          "n": 4
+        },
+        {
+          "lema": "imeti",
+          "n": 3
+        },
+        {
+          "lema": "vrt",
+          "n": 3
+        },
+        {
+          "lema": "vrten",
+          "n": 3
+        },
+        {
+          "lema": "govoriti",
+          "n": 2
+        },
+        {
+          "lema": "prostor",
+          "n": 2
+        },
+        {
+          "lema": "voden",
+          "n": 2
+        },
+        {
+          "lema": "človek",
+          "n": 2
+        },
+        {
+          "lema": "bati",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "video_id": "v02",
+      "top": [
+        {
+          "lema": "leto",
+          "n": 9
+        },
+        {
+          "lema": "sadika",
+          "n": 9
+        },
+        {
+          "lema": "gozd",
+          "n": 5
+        },
+        {
+          "lema": "hektar",
+          "n": 5
+        },
+        {
+          "lema": "slovenski",
+          "n": 4
+        },
+        {
+          "lema": "vzgoja",
+          "n": 3
+        },
+        {
+          "lema": "drevesnica",
+          "n": 2
+        },
+        {
+          "lema": "drevesničar",
+          "n": 2
+        },
+        {
+          "lema": "država",
+          "n": 2
+        },
+        {
+          "lema": "gozden",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "video_id": "v03",
+      "top": [
+        {
+          "lema": "odpadek",
+          "n": 14
+        },
+        {
+          "lema": "iti",
+          "n": 11
+        },
+        {
+          "lema": "podjetje",
+          "n": 9
+        },
+        {
+          "lema": "dober",
+          "n": 8
+        },
+        {
+          "lema": "imeti",
+          "n": 8
+        },
+        {
+          "lema": "lokalen",
+          "n": 8
+        },
+        {
+          "lema": "leto",
+          "n": 7
+        },
+        {
+          "lema": "skupnost",
+          "n": 7
+        },
+        {
+          "lema": "delati",
+          "n": 6
+        },
+        {
+          "lema": "depo",
+          "n": 6
+        }
+      ]
+    },
+    {
+      "video_id": "v04",
+      "top": [
+        {
+          "lema": "gora",
+          "n": 13
+        },
+        {
+          "lema": "alpe",
+          "n": 9
+        },
+        {
+          "lema": "naraven",
+          "n": 9
+        },
+        {
+          "lema": "leto",
+          "n": 8
+        },
+        {
+          "lema": "prostor",
+          "n": 7
+        },
+        {
+          "lema": "alpski",
+          "n": 6
+        },
+        {
+          "lema": "gorski",
+          "n": 6
+        },
+        {
+          "lema": "bel",
+          "n": 5
+        },
+        {
+          "lema": "dediščina",
+          "n": 5
+        },
+        {
+          "lema": "delavnica",
+          "n": 5
+        }
+      ]
+    }
+  ],
+  "tfidf": [
+    {
+      "video_id": "v01",
+      "top": [
+        {
+          "beseda": "mlaka",
+          "n": 6,
+          "df": 1,
+          "tf": 0.07317073170731707,
+          "idf": 1.3862943611198906,
+          "ocena": 0.10143617276487003
+        },
+        {
+          "beseda": "komar",
+          "n": 4,
+          "df": 1,
+          "tf": 0.04878048780487805,
+          "idf": 1.3862943611198906,
+          "ocena": 0.06762411517658003
+        },
+        {
+          "beseda": "vrt",
+          "n": 3,
+          "df": 1,
+          "tf": 0.036585365853658534,
+          "idf": 1.3862943611198906,
+          "ocena": 0.05071808638243502
+        },
+        {
+          "beseda": "vrten",
+          "n": 3,
+          "df": 1,
+          "tf": 0.036585365853658534,
+          "idf": 1.3862943611198906,
+          "ocena": 0.05071808638243502
+        },
+        {
+          "beseda": "voden",
+          "n": 2,
+          "df": 1,
+          "tf": 0.024390243902439025,
+          "idf": 1.3862943611198906,
+          "ocena": 0.03381205758829001
+        },
+        {
+          "beseda": "bati",
+          "n": 1,
+          "df": 1,
+          "tf": 0.012195121951219513,
+          "idf": 1.3862943611198906,
+          "ocena": 0.016906028794145007
+        },
+        {
+          "beseda": "daleč",
+          "n": 1,
+          "df": 1,
+          "tf": 0.012195121951219513,
+          "idf": 1.3862943611198906,
+          "ocena": 0.016906028794145007
+        },
+        {
+          "beseda": "dvoživka",
+          "n": 1,
+          "df": 1,
+          "tf": 0.012195121951219513,
+          "idf": 1.3862943611198906,
+          "ocena": 0.016906028794145007
+        },
+        {
+          "beseda": "esenko",
+          "n": 1,
+          "df": 1,
+          "tf": 0.012195121951219513,
+          "idf": 1.3862943611198906,
+          "ocena": 0.016906028794145007
+        },
+        {
+          "beseda": "gojišče",
+          "n": 1,
+          "df": 1,
+          "tf": 0.012195121951219513,
+          "idf": 1.3862943611198906,
+          "ocena": 0.016906028794145007
+        }
+      ]
+    },
+    {
+      "video_id": "v02",
+      "top": [
+        {
+          "beseda": "sadika",
+          "n": 9,
+          "df": 1,
+          "tf": 0.05660377358490566,
+          "idf": 1.3862943611198906,
+          "ocena": 0.07846949213886173
+        },
+        {
+          "beseda": "gozd",
+          "n": 5,
+          "df": 1,
+          "tf": 0.031446540880503145,
+          "idf": 1.3862943611198906,
+          "ocena": 0.04359416229936763
+        },
+        {
+          "beseda": "hektar",
+          "n": 5,
+          "df": 1,
+          "tf": 0.031446540880503145,
+          "idf": 1.3862943611198906,
+          "ocena": 0.04359416229936763
+        },
+        {
+          "beseda": "vzgoja",
+          "n": 3,
+          "df": 1,
+          "tf": 0.018867924528301886,
+          "idf": 1.3862943611198906,
+          "ocena": 0.026156497379620575
+        },
+        {
+          "beseda": "drevesnica",
+          "n": 2,
+          "df": 1,
+          "tf": 0.012578616352201259,
+          "idf": 1.3862943611198906,
+          "ocena": 0.01743766491974705
+        },
+        {
+          "beseda": "drevesničar",
+          "n": 2,
+          "df": 1,
+          "tf": 0.012578616352201259,
+          "idf": 1.3862943611198906,
+          "ocena": 0.01743766491974705
+        },
+        {
+          "beseda": "gozden",
+          "n": 2,
+          "df": 1,
+          "tf": 0.012578616352201259,
+          "idf": 1.3862943611198906,
+          "ocena": 0.01743766491974705
+        },
+        {
+          "beseda": "gozen",
+          "n": 2,
+          "df": 1,
+          "tf": 0.012578616352201259,
+          "idf": 1.3862943611198906,
+          "ocena": 0.01743766491974705
+        },
+        {
+          "beseda": "izbruh",
+          "n": 2,
+          "df": 1,
+          "tf": 0.012578616352201259,
+          "idf": 1.3862943611198906,
+          "ocena": 0.01743766491974705
+        },
+        {
+          "beseda": "milijon",
+          "n": 2,
+          "df": 1,
+          "tf": 0.012578616352201259,
+          "idf": 1.3862943611198906,
+          "ocena": 0.01743766491974705
+        }
+      ]
+    },
+    {
+      "video_id": "v03",
+      "top": [
+        {
+          "beseda": "odpadek",
+          "n": 14,
+          "df": 1,
+          "tf": 0.019021739130434784,
+          "idf": 1.3862943611198906,
+          "ocena": 0.02636972969521531
+        },
+        {
+          "beseda": "podjetje",
+          "n": 9,
+          "df": 1,
+          "tf": 0.012228260869565218,
+          "idf": 1.3862943611198906,
+          "ocena": 0.01695196908978127
+        },
+        {
+          "beseda": "skupnost",
+          "n": 7,
+          "df": 1,
+          "tf": 0.009510869565217392,
+          "idf": 1.3862943611198906,
+          "ocena": 0.013184864847607655
+        },
+        {
+          "beseda": "delati",
+          "n": 6,
+          "df": 1,
+          "tf": 0.008152173913043478,
+          "idf": 1.3862943611198906,
+          "ocena": 0.011301312726520846
+        },
+        {
+          "beseda": "depo",
+          "n": 6,
+          "df": 1,
+          "tf": 0.008152173913043478,
+          "idf": 1.3862943611198906,
+          "ocena": 0.011301312726520846
+        },
+        {
+          "beseda": "praviti",
+          "n": 6,
+          "df": 1,
+          "tf": 0.008152173913043478,
+          "idf": 1.3862943611198906,
+          "ocena": 0.011301312726520846
+        },
+        {
+          "beseda": "waste",
+          "n": 6,
+          "df": 1,
+          "tf": 0.008152173913043478,
+          "idf": 1.3862943611198906,
+          "ocena": 0.011301312726520846
+        },
+        {
+          "beseda": "začeti",
+          "n": 6,
+          "df": 1,
+          "tf": 0.008152173913043478,
+          "idf": 1.3862943611198906,
+          "ocena": 0.011301312726520846
+        },
+        {
+          "beseda": "zero",
+          "n": 6,
+          "df": 1,
+          "tf": 0.008152173913043478,
+          "idf": 1.3862943611198906,
+          "ocena": 0.011301312726520846
+        },
+        {
+          "beseda": "iti",
+          "n": 11,
+          "df": 2,
+          "tf": 0.014945652173913044,
+          "idf": 0.6931471805599453,
+          "ocena": 0.010359536665977444
+        }
+      ]
+    },
+    {
+      "video_id": "v04",
+      "top": [
+        {
+          "beseda": "gora",
+          "n": 13,
+          "df": 1,
+          "tf": 0.019345238095238096,
+          "idf": 1.3862943611198906,
+          "ocena": 0.026818194485950266
+        },
+        {
+          "beseda": "alpe",
+          "n": 9,
+          "df": 1,
+          "tf": 0.013392857142857142,
+          "idf": 1.3862943611198906,
+          "ocena": 0.018566442336427104
+        },
+        {
+          "beseda": "alpski",
+          "n": 6,
+          "df": 1,
+          "tf": 0.008928571428571428,
+          "idf": 1.3862943611198906,
+          "ocena": 0.012377628224284737
+        },
+        {
+          "beseda": "gorski",
+          "n": 6,
+          "df": 1,
+          "tf": 0.008928571428571428,
+          "idf": 1.3862943611198906,
+          "ocena": 0.012377628224284737
+        },
+        {
+          "beseda": "bel",
+          "n": 5,
+          "df": 1,
+          "tf": 0.00744047619047619,
+          "idf": 1.3862943611198906,
+          "ocena": 0.010314690186903947
+        },
+        {
+          "beseda": "dediščina",
+          "n": 5,
+          "df": 1,
+          "tf": 0.00744047619047619,
+          "idf": 1.3862943611198906,
+          "ocena": 0.010314690186903947
+        },
+        {
+          "beseda": "delavnica",
+          "n": 5,
+          "df": 1,
+          "tf": 0.00744047619047619,
+          "idf": 1.3862943611198906,
+          "ocena": 0.010314690186903947
+        },
+        {
+          "beseda": "deklica",
+          "n": 4,
+          "df": 1,
+          "tf": 0.005952380952380952,
+          "idf": 1.3862943611198906,
+          "ocena": 0.008251752149523157
+        },
+        {
+          "beseda": "kulturen",
+          "n": 4,
+          "df": 1,
+          "tf": 0.005952380952380952,
+          "idf": 1.3862943611198906,
+          "ocena": 0.008251752149523157
+        },
+        {
+          "beseda": "prelaz",
+          "n": 4,
+          "df": 1,
+          "tf": 0.005952380952380952,
+          "idf": 1.3862943611198906,
+          "ocena": 0.008251752149523157
+        }
+      ]
+    }
+  ],
+  "pos": [
+    {
+      "n": 42,
+      "video_id": "v01",
+      "vrsta": "NOUN"
+    },
+    {
+      "n": 16,
+      "video_id": "v01",
+      "vrsta": "ADJ"
+    },
+    {
+      "n": 16,
+      "video_id": "v01",
+      "vrsta": "VERB"
+    },
+    {
+      "n": 10,
+      "video_id": "v01",
+      "vrsta": "DET"
+    },
+    {
+      "n": 6,
+      "video_id": "v01",
+      "vrsta": "ADV"
+    },
+    {
+      "n": 3,
+      "video_id": "v01",
+      "vrsta": "ADP"
+    },
+    {
+      "n": 2,
+      "video_id": "v01",
+      "vrsta": "PART"
+    },
+    {
+      "n": 2,
+      "video_id": "v01",
+      "vrsta": "PROPN"
+    },
+    {
+      "n": 2,
+      "video_id": "v01",
+      "vrsta": "SCONJ"
+    },
+    {
+      "n": 1,
+      "video_id": "v01",
+      "vrsta": "CCONJ"
+    },
+    {
+      "n": 1,
+      "video_id": "v01",
+      "vrsta": "PRON"
+    },
+    {
+      "n": 86,
+      "video_id": "v02",
+      "vrsta": "NOUN"
+    },
+    {
+      "n": 44,
+      "video_id": "v02",
+      "vrsta": "ADJ"
+    },
+    {
+      "n": 19,
+      "video_id": "v02",
+      "vrsta": "VERB"
+    },
+    {
+      "n": 8,
+      "video_id": "v02",
+      "vrsta": "ADV"
+    },
+    {
+      "n": 4,
+      "video_id": "v02",
+      "vrsta": "DET"
+    },
+    {
+      "n": 4,
+      "video_id": "v02",
+      "vrsta": "SCONJ"
+    },
+    {
+      "n": 3,
+      "video_id": "v02",
+      "vrsta": "ADP"
+    },
+    {
+      "n": 2,
+      "video_id": "v02",
+      "vrsta": "PART"
+    },
+    {
+      "n": 2,
+      "video_id": "v02",
+      "vrsta": "PROPN"
+    },
+    {
+      "n": 1,
+      "video_id": "v02",
+      "vrsta": "PRON"
+    },
+    {
+      "n": 343,
+      "video_id": "v03",
+      "vrsta": "NOUN"
+    },
+    {
+      "n": 172,
+      "video_id": "v03",
+      "vrsta": "VERB"
+    },
+    {
+      "n": 151,
+      "video_id": "v03",
+      "vrsta": "ADJ"
+    },
+    {
+      "n": 43,
+      "video_id": "v03",
+      "vrsta": "SCONJ"
+    },
+    {
+      "n": 42,
+      "video_id": "v03",
+      "vrsta": "ADV"
+    },
+    {
+      "n": 34,
+      "video_id": "v03",
+      "vrsta": "PART"
+    },
+    {
+      "n": 28,
+      "video_id": "v03",
+      "vrsta": "PROPN"
+    },
+    {
+      "n": 23,
+      "video_id": "v03",
+      "vrsta": "DET"
+    },
+    {
+      "n": 20,
+      "video_id": "v03",
+      "vrsta": "CCONJ"
+    },
+    {
+      "n": 18,
+      "video_id": "v03",
+      "vrsta": "ADP"
+    },
+    {
+      "n": 5,
+      "video_id": "v03",
+      "vrsta": "PRON"
+    },
+    {
+      "n": 294,
+      "video_id": "v04",
+      "vrsta": "NOUN"
+    },
+    {
+      "n": 180,
+      "video_id": "v04",
+      "vrsta": "ADJ"
+    },
+    {
+      "n": 125,
+      "video_id": "v04",
+      "vrsta": "VERB"
+    },
+    {
+      "n": 37,
+      "video_id": "v04",
+      "vrsta": "PROPN"
+    },
+    {
+      "n": 36,
+      "video_id": "v04",
+      "vrsta": "ADV"
+    },
+    {
+      "n": 25,
+      "video_id": "v04",
+      "vrsta": "PART"
+    },
+    {
+      "n": 22,
+      "video_id": "v04",
+      "vrsta": "ADP"
+    },
+    {
+      "n": 19,
+      "video_id": "v04",
+      "vrsta": "DET"
+    },
+    {
+      "n": 16,
+      "video_id": "v04",
+      "vrsta": "SCONJ"
+    },
+    {
+      "n": 4,
+      "video_id": "v04",
+      "vrsta": "CCONJ"
+    }
+  ],
+  "dolzine": [
+    {
+      "stavkov": 7,
+      "min": 9,
+      "max": 44,
+      "povprecje": 22.285714285714285,
+      "video_id": "v01",
+      "vrsta": "informativni prispevek"
+    },
+    {
+      "stavkov": 16,
+      "min": 5,
+      "max": 34,
+      "povprecje": 18.625,
+      "video_id": "v02",
+      "vrsta": "informativni prispevek"
+    },
+    {
+      "stavkov": 42,
+      "min": 5,
+      "max": 216,
+      "povprecje": 37.54761904761905,
+      "video_id": "v03",
+      "vrsta": "dokumentarni video"
+    },
+    {
+      "stavkov": 69,
+      "min": 2,
+      "max": 71,
+      "povprecje": 17.217391304347824,
+      "video_id": "v04",
+      "vrsta": "dokumentarni video"
+    }
+  ],
+  "poVrsti": [
+    {
+      "_id": "dokumentarni video",
+      "stavkov": 111,
+      "povprecje": 24.90990990990991
+    },
+    {
+      "_id": "informativni prispevek",
+      "stavkov": 23,
+      "povprecje": 19.73913043478261
+    }
+  ],
+  "korpus": {
+    "vsi": [
+      {
+        "_id": "leto",
+        "n": 24,
+        "videi": [
+          "v02",
+          "v04",
+          "v03"
+        ],
+        "df": 3
+      },
+      {
+        "_id": "imeti",
+        "n": 15,
+        "videi": [
+          "v01",
+          "v03",
+          "v02",
+          "v04"
+        ],
+        "df": 4
+      },
+      {
+        "_id": "odpadek",
+        "n": 14,
+        "videi": [
+          "v03"
+        ],
+        "df": 1
+      },
+      {
+        "_id": "gora",
+        "n": 13,
+        "videi": [
+          "v04"
+        ],
+        "df": 1
+      },
+      {
+        "_id": "iti",
+        "n": 13,
+        "videi": [
+          "v04",
+          "v03"
+        ],
+        "df": 2
+      },
+      {
+        "_id": "prostor",
+        "n": 12,
+        "videi": [
+          "v01",
+          "v03",
+          "v04"
+        ],
+        "df": 3
+      },
+      {
+        "_id": "naraven",
+        "n": 11,
+        "videi": [
+          "v01",
+          "v02",
+          "v04"
+        ],
+        "df": 3
+      },
+      {
+        "_id": "drug",
+        "n": 10,
+        "videi": [
+          "v01",
+          "v03",
+          "v04"
+        ],
+        "df": 3
+      },
+      {
+        "_id": "človek",
+        "n": 10,
+        "videi": [
+          "v04",
+          "v03",
+          "v01"
+        ],
+        "df": 3
+      },
+      {
+        "_id": "alpe",
+        "n": 9,
+        "videi": [
+          "v04"
+        ],
+        "df": 1
+      }
+    ],
+    "vVsakem": [
+      {
+        "_id": "imeti",
+        "n": 15,
+        "videi": [
+          "v01",
+          "v03",
+          "v02",
+          "v04"
+        ],
+        "df": 4
+      },
+      {
+        "_id": "velik",
+        "n": 7,
+        "videi": [
+          "v01",
+          "v03",
+          "v02",
+          "v04"
+        ],
+        "df": 4
+      }
+    ],
+    "samoEden": [
+      {
+        "_id": "v01",
+        "leme": [
+          {
+            "lema": "mlaka",
+            "n": 6
+          },
+          {
+            "lema": "komar",
+            "n": 4
+          },
+          {
+            "lema": "vrt",
+            "n": 3
+          },
+          {
+            "lema": "vrten",
+            "n": 3
+          },
+          {
+            "lema": "voden",
+            "n": 2
+          },
+          {
+            "lema": "bati",
+            "n": 1
+          },
+          {
+            "lema": "daleč",
+            "n": 1
+          },
+          {
+            "lema": "dvoživka",
+            "n": 1
+          },
+          {
+            "lema": "esenko",
+            "n": 1
+          },
+          {
+            "lema": "gojišče",
+            "n": 1
+          }
+        ]
+      },
+      {
+        "_id": "v02",
+        "leme": [
+          {
+            "lema": "sadika",
+            "n": 9
+          },
+          {
+            "lema": "gozd",
+            "n": 5
+          },
+          {
+            "lema": "hektar",
+            "n": 5
+          },
+          {
+            "lema": "vzgoja",
+            "n": 3
+          },
+          {
+            "lema": "drevesnica",
+            "n": 2
+          },
+          {
+            "lema": "drevesničar",
+            "n": 2
+          },
+          {
+            "lema": "gozden",
+            "n": 2
+          },
+          {
+            "lema": "gozen",
+            "n": 2
+          },
+          {
+            "lema": "izbruh",
+            "n": 2
+          },
+          {
+            "lema": "milijon",
+            "n": 2
+          }
+        ]
+      },
+      {
+        "_id": "v03",
+        "leme": [
+          {
+            "lema": "odpadek",
+            "n": 14
+          },
+          {
+            "lema": "podjetje",
+            "n": 9
+          },
+          {
+            "lema": "skupnost",
+            "n": 7
+          },
+          {
+            "lema": "delati",
+            "n": 6
+          },
+          {
+            "lema": "depo",
+            "n": 6
+          },
+          {
+            "lema": "praviti",
+            "n": 6
+          },
+          {
+            "lema": "waste",
+            "n": 6
+          },
+          {
+            "lema": "začeti",
+            "n": 6
+          },
+          {
+            "lema": "zero",
+            "n": 6
+          },
+          {
+            "lema": "evropski",
+            "n": 5
+          }
+        ]
+      },
+      {
+        "_id": "v04",
+        "leme": [
+          {
+            "lema": "gora",
+            "n": 13
+          },
+          {
+            "lema": "alpe",
+            "n": 9
+          },
+          {
+            "lema": "alpski",
+            "n": 6
+          },
+          {
+            "lema": "gorski",
+            "n": 6
+          },
+          {
+            "lema": "bel",
+            "n": 5
+          },
+          {
+            "lema": "dediščina",
+            "n": 5
+          },
+          {
+            "lema": "delavnica",
+            "n": 5
+          },
+          {
+            "lema": "deklica",
+            "n": 4
+          },
+          {
+            "lema": "kulturen",
+            "n": 4
+          },
+          {
+            "lema": "prelaz",
+            "n": 4
+          }
+        ]
+      }
+    ]
+  },
+  "pari": [
+    {
+      "a": "v01",
+      "b": "v02",
+      "skupneKljucne": [],
+      "skupneTeme": [
+        "varstvo okolja"
+      ],
+      "n": 0
+    },
+    {
+      "a": "v01",
+      "b": "v03",
+      "skupneKljucne": [],
+      "skupneTeme": [
+        "varstvo okolja"
+      ],
+      "n": 0
+    },
+    {
+      "a": "v01",
+      "b": "v04",
+      "skupneKljucne": [],
+      "skupneTeme": [
+        "varstvo okolja"
+      ],
+      "n": 0
+    },
+    {
+      "a": "v02",
+      "b": "v03",
+      "skupneKljucne": [],
+      "skupneTeme": [
+        "varstvo okolja"
+      ],
+      "n": 0
+    },
+    {
+      "a": "v02",
+      "b": "v04",
+      "skupneKljucne": [],
+      "skupneTeme": [
+        "varstvo okolja"
+      ],
+      "n": 0
+    },
+    {
+      "a": "v03",
+      "b": "v04",
+      "skupneKljucne": [],
+      "skupneTeme": [
+        "varstvo okolja"
+      ],
+      "n": 0
+    }
+  ],
+  "besedisce": [
+    {
+      "a": "v03",
+      "b": "v04",
+      "skupaj": 62,
+      "unija": 862,
+      "jaccard": 0.07192575406032482
+    },
+    {
+      "a": "v02",
+      "b": "v03",
+      "skupaj": 16,
+      "unija": 543,
+      "jaccard": 0.029465930018416207
+    },
+    {
+      "a": "v01",
+      "b": "v04",
+      "skupaj": 15,
+      "unija": 531,
+      "jaccard": 0.02824858757062147
+    },
+    {
+      "a": "v01",
+      "b": "v02",
+      "skupaj": 4,
+      "unija": 177,
+      "jaccard": 0.022598870056497175
+    },
+    {
+      "a": "v01",
+      "b": "v03",
+      "skupaj": 11,
+      "unija": 495,
+      "jaccard": 0.022222222222222223
+    },
+    {
+      "a": "v02",
+      "b": "v04",
+      "skupaj": 11,
+      "unija": 588,
+      "jaccard": 0.01870748299319728
+    }
+  ],
+  "iskanje": {
+    "Q1_tema": {
+      "kriterij": "varstvo okolja",
+      "zadetki": [
+        {
+          "video_id": "v01",
+          "naslov": "Kmečki glas predstavlja: Ivan Esenko o vlogi vrtne mlake",
+          "teme": [
+            "biotska raznovrstnost",
+            "vrtna mlaka",
+            "varstvo okolja"
+          ]
+        },
+        {
+          "video_id": "v02",
+          "naslov": "Kmečki glas predstavlja: sprejem gozdnih sadik v revirju Vodice",
+          "teme": [
+            "gozdarstvo",
+            "obnova gozda",
+            "varstvo okolja"
+          ]
+        },
+        {
+          "video_id": "v03",
+          "naslov": "Od ponovne uporabe do Zero Waste (Zgodbe iz Slovenije)",
+          "teme": [
+            "odpadki",
+            "ponovna uporaba",
+            "varstvo okolja"
+          ]
+        },
+        {
+          "video_id": "v04",
+          "naslov": "Ogenj v Alpah 2019: prelaz Vršič pripoveduje",
+          "teme": [
+            "naravna in kulturna dediščina",
+            "gore",
+            "varstvo okolja"
+          ]
+        }
+      ]
+    },
+    "Q2_ena_od_besed": {
+      "kriterij": [
+        "mlaka",
+        "odpadek"
+      ],
+      "zadetki": [
+        {
+          "video_id": "v01",
+          "naslov": "Kmečki glas predstavlja: Ivan Esenko o vlogi vrtne mlake",
+          "teme": [
+            "biotska raznovrstnost",
+            "vrtna mlaka",
+            "varstvo okolja"
+          ]
+        },
+        {
+          "video_id": "v03",
+          "naslov": "Od ponovne uporabe do Zero Waste (Zgodbe iz Slovenije)",
+          "teme": [
+            "odpadki",
+            "ponovna uporaba",
+            "varstvo okolja"
+          ]
+        }
+      ]
+    },
+    "Q3_skupne": {
+      "kriterij": "v04",
+      "zadetki": []
+    },
+    "Q4_tema_obdobje": {
+      "kriterij": {
+        "tema": "varstvo okolja",
+        "od": "2020-01-01",
+        "do": "2020-12-31"
+      },
+      "zadetki": [
+        {
+          "video_id": "v04",
+          "naslov": "Ogenj v Alpah 2019: prelaz Vršič pripoveduje",
+          "teme": [
+            "naravna in kulturna dediščina",
+            "gore",
+            "varstvo okolja"
+          ]
+        },
+        {
+          "video_id": "v01",
+          "naslov": "Kmečki glas predstavlja: Ivan Esenko o vlogi vrtne mlake",
+          "teme": [
+            "biotska raznovrstnost",
+            "vrtna mlaka",
+            "varstvo okolja"
+          ]
+        },
+        {
+          "video_id": "v02",
+          "naslov": "Kmečki glas predstavlja: sprejem gozdnih sadik v revirju Vodice",
+          "teme": [
+            "gozdarstvo",
+            "obnova gozda",
+            "varstvo okolja"
+          ]
+        }
+      ]
+    },
+    "Q5_vrsta_tema": {
+      "kriterij": {
+        "vrsta": "dokumentarni video",
+        "tema": "ponovna uporaba"
+      },
+      "zadetki": [
+        {
+          "video_id": "v03",
+          "naslov": "Od ponovne uporabe do Zero Waste (Zgodbe iz Slovenije)",
+          "teme": [
+            "odpadki",
+            "ponovna uporaba",
+            "varstvo okolja"
+          ]
+        }
+      ]
+    }
+  }
+}
