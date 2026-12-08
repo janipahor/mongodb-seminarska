@@ -14,7 +14,7 @@ Seminarska naloga iz MongoDB. Štirje posnetki prikazujejo lokalni odnos do okol
 
 ## Ponovi analizo v MongoDB Atlas
 
-Priloženi izpisi so preverjeni na ločeni lokalni instanci MongoDB 7.0.24.
+Analizo smo najprej preverili lokalno, nato pa 8. decembra 2026 uspešno izvedli v MongoDB Atlasu: 1.900 besed, 188 stavkov, 4 videoposnetki in 4 analize. Priloženi datoteki `rezultati/videoposnetki.json` in `rezultati/analize.json` sta neposredna izvoza iz Atlasa z orodjem `mongoexport`. Datoteka `rezultati/izpisi.json` vsebuje izpise poizvedb iz istega zagona v Atlasu.
 
 1. V Atlasu odpri **Connect → Shell**. Namesti `mongosh`, izberi uporabnika baze in dovoli samo naslov naprave, s katere se povezuješ.
 2. V terminalu odpri mapo repozitorija.
